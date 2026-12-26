@@ -1,0 +1,54 @@
+id,company,fact,value,label,source,checked
+shopify-basic-yearly,Shopify,Basic price per month paid yearly (US),$29,reported,https://aistackguides.com/blog/shopify-pricing-2026,2026-12-26
+shopify-basic-monthly,Shopify,Basic price per month paid monthly (US),$39,reported,https://aistackguides.com/blog/shopify-pricing-2026,2026-12-26
+shopify-grow-yearly,Shopify,Grow price per month paid yearly (US),$79,reported,https://aistackguides.com/blog/shopify-pricing-2026,2026-12-26
+shopify-grow-monthly,Shopify,Grow price per month paid monthly (US),$105,reported,https://aistackguides.com/blog/shopify-pricing-2026,2026-12-26
+shopify-advanced-yearly,Shopify,Advanced price per month paid yearly (US),$299,reported,https://aistackguides.com/blog/shopify-pricing-2026,2026-12-26
+shopify-advanced-monthly,Shopify,Advanced price per month paid monthly (US),$399,reported,https://aistackguides.com/blog/shopify-pricing-2026,2026-12-26
+shopify-plus-1y,Shopify,Plus price per month on a 1-year term,"$2,500",official,https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/shopify-plus-plan,2026-12-26
+shopify-plus-3y,Shopify,Plus price per month on a 3-year term,"$2,300",official,https://help.shopify.com/en/manual/intro-to-shopify/pricing-plans/plans-features/shopify-plus-plan,2026-12-26
+shopify-card-online,Shopify,US online card rate for Basic / Grow / Advanced,2.9% / 2.7% / 2.5% + $0.30,reported,https://aistackguides.com/blog/shopify-pricing-2026,2026-12-26
+shopify-third-party-fee,Shopify,Fee for other payment providers on Basic / Grow / Advanced / Plus,2% / 1% / 0.6% / 0.2%,official,https://www.shopify.com/pricing,2026-12-26
+shopify-staff,Shopify,Staff accounts on Basic / Grow / Advanced / Plus,0 / 5 / 15 / unlimited,official,https://help.shopify.com/en/manual/your-account/users/users-plan-requirements,2026-12-26
+shopify-variants,Shopify,Variants per product,"2,048",official,https://shopify.dev/changelog/posts/the-product-variant-limit-is-now-2048-for-all-merchants,2026-12-26
+shopify-api,Shopify,GraphQL Admin API points per second on standard / Advanced / Plus,"100 / 200 / 1,000",official,https://shopify.dev/docs/apps/build/apis/graphql-admin/rate-limits,2026-12-26
+shopify-plus-variable-fee,Shopify,Plus variable fee on online sales,0.25% to 0.40%,reported,https://beancount.io/blog/2026/09/12/shopify-plus-platform-fee-increase-variable-fee-merchant-guide,2026-12-26
+shopify-plus-threshold,Shopify,Monthly sales where the Plus variable fee starts,"about $800,000",reported,https://anatta.io/blog/shopify-plus-pricing/,2026-12-26
+shopify-oxygen,Shopify,Extra cost of Oxygen hosting on paid plans,$0,official,https://shopify.dev/docs/storefronts/headless/hydrogen/fundamentals,2026-12-26
+theme-horizon,Shopify,Horizon latest version,4.5.1 (2026-12-17),official,https://themes.shopify.com/themes/horizon,2026-12-26
+theme-dawn,Shopify,Dawn latest version,16.2.0 (2026-11-16),official,https://themes.shopify.com/themes/dawn,2026-12-26
+theme-paid,Shopify,Paid theme prices on the first Theme Store page,$110 to $500,official,https://themes.shopify.com/themes?price=paid,2026-12-26
+woo-plugin,WooCommerce,Plugin price,$0,official,https://woocommerce.com/pricing/,2026-12-26
+woo-hosting,WooCommerce,Hosting per month for most stores,$25 to $350,official,https://woocommerce.com/pricing/,2026-12-26
+woo-extensions,WooCommerce,Price per extension per year,$29 to $299,official,https://woocommerce.com/pricing/,2026-12-26
+woo-card,WooCommerce,WooPayments US card rate,2.9% + $0.30,official,https://woocommerce.com/document/woopayments/fees-and-debits/fees/,2026-12-26
+magento-support,Adobe,Adobe Commerce 2.4.9 end of regular support,2029-05-31,official,https://experienceleague.adobe.com/en/docs/commerce-operations/release/planning/lifecycle-policy,2026-12-26
+magento-hosting,Magento,Managed Open Source hosting per year,"$1,800 to $18,000",reported,https://www.mgt-commerce.com/blog/magento-license-cost/,2026-12-26
+magento-build,Magento,Open Source development and customization,"$5,000 to $50,000+",reported,https://www.mgt-commerce.com/blog/magento-license-cost/,2026-12-26
+magento-maintenance,Magento,Open Source maintenance and support per year,"$3,000 to $20,000",reported,https://www.mgt-commerce.com/blog/magento-license-cost/,2026-12-26
+bigcommerce-yearly,BigCommerce,Core / Growth / Scale per month paid yearly,$29 / $79 / $299,official,https://www.bigcommerce.com/pricing/,2026-12-26
+bigcommerce-monthly,BigCommerce,Core / Growth / Scale per month paid monthly,$39 / $105 / $399,official,https://www.bigcommerce.com/pricing/,2026-12-26
+bigcommerce-limits,BigCommerce,Sales limits for Core / Growth / Scale,"$30,000 a year / $100,000 a year / $33,333 a month then 0.9%",official,https://www.bigcommerce.com/pricing/,2026-12-26
+bigcommerce-variants,BigCommerce,SKUs per product,600,official,https://support.bigcommerce.com/articles/en_US/Knowledge/Platform-Limits,2026-12-26
+wix-yearly,Wix,Core / Business / Business Elite per month paid yearly (US),$29 / $39 / $159,reported,https://neweb.ai/pages/guides/wix-pricing,2026-12-26
+wix-card,Wix,US card rate,2.9% + $0.30,reported,https://digitaldropshippingmastery.com/wix-fee-calculator/,2026-12-26
+klaviyo-entry,Klaviyo,Email plan per month at 500 profiles,$20,official,https://www.klaviyo.com/pricing,2026-12-26
+omnisend-entry,Omnisend,Standard plan per month at 500 contacts without discount,$16,official,https://www.omnisend.com/pricing/,2026-12-26
+email-5000,Omnisend / Klaviyo / Mailchimp,Price per month at 5000 contacts,$81 / $100 / $100,reported,https://aboutmartech.com/blog/klaviyo-vs-omnisend-vs-mailchimp/,2026-12-26
+email-10000,Omnisend / Klaviyo / Mailchimp,Price per month at 10000 contacts,$132 / $150 / $135,reported,https://aboutmartech.com/blog/klaviyo-vs-omnisend-vs-mailchimp/,2026-12-26
+theme-custom,Developers,Custom Shopify theme,"$5,000 to $25,000",reported,https://theexpertcommunity.com/blog/shopify-developer-cost,2026-12-26
+hire-freelancer,Freelancers,Typical store build,"$1,000 to $15,000",reported,https://xpertshire.com/shopify-expert-cost/,2026-12-26
+hire-agency,Agencies,Typical store build,"$5,000 to $50,000+",reported,https://xpertshire.com/shopify-expert-cost/,2026-12-26
+shopify-payments-countries,Shopify,Countries and regions with Shopify Payments,41,official,https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries,2026-12-26
+shopify-options,Shopify,Options per product,3,official,https://help.shopify.com/en/manual/products/variants/add-variants,2026-12-26
+shopify-themes,Shopify,Themes per store on Basic to Advanced / Plus,20 / 100,official,https://help.shopify.com/en/manual/online-store/themes/adding-themes,2026-12-26
+shopify-redirects,Shopify,URL redirects on standard plans / Plus,"100,000 / 200,000,000",official,https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect,2026-12-26
+shopify-checkout-apps,Shopify,Apps on the information and shipping and payment steps,Plus only,official,https://help.shopify.com/en/manual/checkout-settings/customize-checkout-configurations,2026-12-26
+shopify-b2b,Shopify,B2B catalogs on Basic to Advanced / Plus,up to 3 / unlimited,official,https://www.shopify.com/pricing,2026-12-26
+shopify-headless-build,Developers,Headless store build,"$60,000 to $200,000+",reported,https://shopify.ecom-store.pro/blog/hire-shopify-developer/,2026-12-26
+shopify-private-app,Developers,Private app build,"$8,000 to $40,000",reported,https://xpertshire.com/shopify-expert-cost/,2026-12-26
+theme-mobile-speed,Shopify,PageSpeed mobile score for Horizon / Dawn (May 2026 test),52 / 82,reported,https://craftshift.com/shopify-horizon-vs-dawn-2026/,2026-12-26
+bigcommerce-providers,BigCommerce,Providers with no extra fee,Stripe and PayPal and others,official,https://www.bigcommerce.com/dm/plan-pricing-updates-2026,2026-12-26
+wix-options,Wix,Options per product,6,official,https://support.wix.com/en/article/wix-stores-limits-recommended-guidelines,2026-12-26
+wix-variants,Wix,Variants per product,"1,000",official,https://support.wix.com/en/article/wix-stores-request-ability-to-create-over-1000-product-variants,2026-12-26
+mailchimp-entry,Mailchimp,Essentials plan per month at 500 contacts,$13,reported,https://aboutmartech.com/blog/klaviyo-vs-omnisend-vs-mailchimp/,2026-12-26
